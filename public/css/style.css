@@ -1,0 +1,149 @@
+body {
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    color: #2b2d42;
+    min-height: 100vh;
+}
+
+.container, .kotak-admin {
+    background: #ffffff;
+    max-width: 400px;
+    margin: 48px auto 32px auto;
+    padding: 32px 22px 36px 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 24px 0 #2b74c21a;
+    box-sizing: border-box;
+}
+
+h1, h2 {
+    text-align: center;
+    letter-spacing: 1px;
+    color: #2461c2;
+    margin-bottom: 32px;
+    font-weight: 600;
+    font-size: 1.6em;
+}
+
+input[type=text], input[type=email], input[type=password] {
+    width: 100%;
+    padding: 10px 10px 10px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #cfe2fd;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #fafdff;
+    transition: border 0.23s;
+    box-sizing: border-box;
+}
+input:focus {
+    border: 1.5px solid #36a3ff;
+    outline: none;
+    background: #f4f7fe;
+}
+
+button, .tombol-pesan, .menu a, .menu-admin a {
+    background: #368cff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    border: none;
+    font-size: 17px;
+    font-weight: 500;
+    width: 100%;
+    padding: 12px 0;
+    margin: 18px 0 0 0;
+    box-shadow: 0 2px 4px 0 #00375911;
+    cursor: pointer;
+    transition: background 0.25s;
+    display: block;
+}
+button:hover, .tombol-pesan:hover, .menu a:hover, .menu-admin a:hover {
+    background: #1760c2;
+}
+
+.admin-link {
+    position: absolute;
+    top: 22px;
+    right: 36px;
+    font-size: 14px;
+}
+.admin-link:hover { opacity: 1; }
+
+.form-error {
+    background: #fee3db;
+    color: #c62828;
+    border-left: 4px solid #c62828;
+    padding: 10px;
+    border-radius: 7px;
+    margin-bottom: 16px;
+    font-size: 15px;
+}
+.notif-sukses {
+    background: #d0f7e2;
+    color: #258c42;
+    border-left: 4px solid #2bd07c;
+    padding: 10px;
+    border-radius: 7px;
+    margin-bottom: 14px;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .container, .kotak-admin { max-width: 97vw; padding: 18px 2vw; }
+    h1, h2 { font-size: 1.15em; margin-bottom:22px; }
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0 10px 0;
+    background: #f5fafd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+table, th, td {
+    border: 1px solid #e1eaf9;
+}
+th {
+    background: #f4f7ff;
+    color: #1760c2;
+    font-weight: 700;
+    padding: 10px;
+    font-size: 15px;
+}
+td {
+    color: #2b2d42;
+    padding: 8px 7px;
+    font-size: 15px;
+}
+.menu, .menu-admin { gap: 18px; }
+.menu a, .menu-admin a { margin: 7px 0 0 0; font-size: 16.2px; }
+ul {padding-left: 20px;margin-bottom: 11px;}
+
+.header-nav {
+    background: #fff;
+    border-bottom: 1px solid #e1eaf9;
+    padding: 14px 0;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px 0 #2b74c20a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.header-nav a {
+    display: inline-block;
+    margin: 0 6px;
+    padding: 8px 14px;
+    background: #f4f7ff;
+    color: #1760c2;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+.header-nav a:hover {
+    background: #e8f0ff;
+}
